@@ -1,0 +1,9 @@
+services:
+  inventory-app:
+    build: .
+    volumes:
+      - ./data:/app/data:ro
+      - ./db:/app/db
+    environment:
+      - DB_PATH=/app/db/inventory.db
+    command: ["load-data"] 

@@ -1,0 +1,6 @@
+pandas
+sqlalchemy
+typer
+loguru
+pytest
+python-dotenv
