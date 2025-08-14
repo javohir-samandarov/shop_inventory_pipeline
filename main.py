@@ -4,11 +4,10 @@ from sqlalchemy.orm import Session
 from etl.models import Catalog, Product  
 import os
 
-# Use environment variable for DB path
+# environment variable for DB path
 DB_PATH = os.getenv('DB_PATH', 'inventory.db')
 engine = create_engine(f"sqlite:///{DB_PATH}")
 
-# Create our command machine  
 app = typer.Typer()  
 #engine = create_engine("sqlite:///inventory.db")  
 
